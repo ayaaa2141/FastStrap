@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.faststrap.dev"
+    namespace = "com.example.modus"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.faststrap.dev"
+        applicationId = "com.example.modus"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
